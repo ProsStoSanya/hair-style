@@ -1,0 +1,1 @@
+export const navLists = ["O nas", "Usługi", "Cennik", "Kontakt"];
